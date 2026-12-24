@@ -1,28 +1,13 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <meta name="viewport" content="width=device-width" />
-    <title>Покупка</title>
-</head>
-<body>
-    <div>
-        <h3>Покупка</h3>
-        <form method="post">{% csrf_token %}
-            <input type="hidden" value="{{ view.kwargs.product_id }}" name="product" />
-            <table>
-                <tr>
-                    <td><p>Введите свое имя </p></td>
-                    <td><input type="text" name="person" /> </td>
-                </tr>
-                <tr>
-                    <td><p>Введите адрес доставки:</p></td>
-                    <td>
-                        <input type="text" name="address" />
-                    </td>
-                </tr>
-                <tr><td><input type="submit" value="Отправить" /> </td><td></td></tr>
-            </table>
-        </form>
-    </div>
-</body>
-</html>
+{% extends "shop/base.html" %}
+{% block title %}Покупка{% endblock %}
+{% block content %}
+<p><a href="{% url 'index' %}">← Каталог</a></p>
+<div class="panel"><p class="eyebrow">Оформление одной единицы</p>
+<h1>{{ product.name }}</h1><p class="price">{{ product.price }} ₽</p>
+<p>Доступно: {{ product.stock }} шт.</p>
+{{ form.non_field_errors }}
+{% if product.stock %}<form method="post" action="{% url 'buy' product.pk %}">{% csrf_token %}
+{% for field in form %}<p>{{ field.label_tag }}{{ field }}{{ field.errors }}</p>{% endfor %}
+<button type="submit">Подтвердить покупку</button>
+</form>{% else %}<p class="unavailable">Нет в наличии</p>{% endif %}
+</div>{% endblock %}

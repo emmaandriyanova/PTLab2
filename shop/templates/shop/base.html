@@ -1,0 +1,20 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}Витрина{% endblock %} · Ателье формы</title>
+<style>
+:root{color-scheme:light;--ink:#172e2b;--green:#204943;--paper:#f7f5ef;--border:#c6cfc6}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.5 system-ui,sans-serif}
+header{background:var(--green);color:white;padding:1.1rem max(6vw,1.3rem)}header a{color:white;text-decoration:none;font:1.45rem Georgia,serif}
+main{max-width:970px;margin:2.5rem auto;padding:0 1.25rem}h1{font:clamp(2rem,4vw,3rem) Georgia,serif;margin:.35rem 0}
+.intro,small{color:#4b625b}.eyebrow{font-size:.77rem;letter-spacing:.13em;text-transform:uppercase;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1rem}
+article,.panel{padding:1.25rem;background:#fff;border:1px solid var(--border);border-radius:.5rem}h2{font:1.4rem Georgia,serif;margin:.1rem 0 .4rem}
+.price{font-variant-numeric:tabular-nums;font-weight:650}a{color:var(--green)}.btn,button{display:inline-block;background:var(--green);color:white;text-decoration:none;border:0;border-radius:.3rem;padding:.5rem 1rem;font:inherit;cursor:pointer}
+.unavailable{display:inline-block;color:#70453d;background:#f7ece7;padding:.45rem .8rem;border-radius:.3rem}
+.success{border-left:4px solid var(--green);background:#e5efe8;padding:.7rem 1rem}
+.errorlist{color:#862919;margin:0;padding-left:1.3rem}.panel{max-width:550px}label{display:block;font-weight:650}input{width:100%;margin-top:.3rem;padding:.6rem;font:inherit;border:1px solid #77867e;border-radius:.25rem}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #cb892d;outline-offset:3px}
+</style></head>
+<body><header><a href="{% url 'index' %}">Ателье формы</a></header><main>
+{% for message in messages %}<p class="success" role="status">{{ message }}</p>{% endfor %}
+{% block content %}{% endblock %}
+</main></body></html>

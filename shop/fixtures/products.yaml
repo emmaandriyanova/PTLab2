@@ -1,15 +1,12 @@
 - model: shop.product
   pk: 1
-  fields:
-    name: Стол
-    price: 2000
+  fields: {name: "Наручные часы с ручным заводом", price: 180000, stock: 3}
 - model: shop.product
   pk: 2
-  fields:
-    name: Стул
-    price: 1000
+  fields: {name: "Шёлковый платок", price: 18000, stock: 1}
 - model: shop.product
   pk: 3
-  fields:
-    name: Табурет
-    price: 500
+  fields: {name: "Серебряное перо", price: 42000, stock: 0}
+- model: shop.product
+  pk: 4
+  fields: {name: "Кожаный дорожный саквояж", price: 96000, stock: 2}
