@@ -1,26 +1,14 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <meta name="viewport" content="width=device-width" />
-    <title>Товары</title>
-</head>
-<body>
-    <div>
-        <h3>Список</h3>
-        <table>
-            <tr>
-                <td><p>Наименование</p></td>
-                <td><p>Цена</p></td>
-                <td></td>
-            </tr>
-            {% for p in products %}
-                <tr>
-                    <td><p>{{ p.name }}</p></td>
-                    <td><p>{{ p.price }}</p></td>
-                    <td><p><a href="/buy/{{ p.id }}">Купить</a></p></td>
-                </tr>
-            {% endfor %}
-        </table>
-    </div>
-</body>
-</html>
+{% extends "shop/base.html" %}
+{% block title %}Каталог{% endblock %}
+{% block content %}
+<p class="eyebrow">Предметы роскоши · учебная витрина</p>
+<h1>Каталог коллекции</h1>
+<p class="intro">Стоимость в рублях. Доступный остаток указан для каждого изделия.</p>
+<div class="grid">
+{% for product in products %}
+<article><h2>{{ product.name }}</h2><p class="price">{{ product.price }} ₽</p>
+<p>Остаток: <strong>{{ product.stock }}</strong> шт.</p>
+{% if product.stock %}<a class="btn" href="{% url 'buy' product.pk %}">Купить</a>
+{% else %}<span class="unavailable">Нет в наличии</span>{% endif %}</article>
+{% empty %}<p>Каталог пока пуст.</p>{% endfor %}
+</div>{% endblock %}
