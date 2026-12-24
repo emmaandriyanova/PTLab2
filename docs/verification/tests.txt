@@ -1,0 +1,66 @@
+Creating test database for alias 'default' ('test_django_db_variant3')...
+Found 30 test(s).
+Operations to perform:
+  Synchronize unmigrated apps: messages, staticfiles
+  Apply all migrations: admin, auth, contenttypes, sessions, shop
+Synchronizing apps without migrations:
+  Creating tables...
+    Running deferred SQL...
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying auth.0001_initial... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying sessions.0001_initial... OK
+  Applying shop.0001_initial... OK
+  Applying shop.0002_product_stock...test_correctness_data (shop.tests.test_models.ProductTestCase.test_correctness_data) ... ok
+test_correctness_types (shop.tests.test_models.ProductTestCase.test_correctness_types) ... ok
+test_correctness_data (shop.tests.test_models.PurchaseTestCase.test_correctness_data) ... ok
+test_correctness_types (shop.tests.test_models.PurchaseTestCase.test_correctness_types) ... ok
+test_catalog_does_not_accept_post (shop.tests.test_stock.ShopWebTests.test_catalog_does_not_accept_post) ... ok
+test_catalog_lists_fixture_and_hides_sold_out_link (shop.tests.test_stock.ShopWebTests.test_catalog_lists_fixture_and_hides_sold_out_link) ... ok
+test_csrf_required_for_purchase (shop.tests.test_stock.ShopWebTests.test_csrf_required_for_purchase) ... ok
+test_empty_catalog (shop.tests.test_stock.ShopWebTests.test_empty_catalog) ... ok
+test_get_only_displays_form (shop.tests.test_stock.ShopWebTests.test_get_only_displays_form) ... ok
+test_invalid_form_does_not_change_stock (shop.tests.test_stock.ShopWebTests.test_invalid_form_does_not_change_stock) ... ok
+test_missing_product_returns_404_for_get_and_post (shop.tests.test_stock.ShopWebTests.test_missing_product_returns_404_for_get_and_post) ... ok
+test_sold_out_direct_get_has_no_submit (shop.tests.test_stock.ShopWebTests.test_sold_out_direct_get_has_no_submit) ... ok
+test_stale_form_cannot_purchase_again (shop.tests.test_stock.ShopWebTests.test_stale_form_cannot_purchase_again) ... ok
+test_success_redirect_and_refresh (shop.tests.test_stock.ShopWebTests.test_success_redirect_and_refresh) ... ok
+test_url_selects_product_not_extra_form_field (shop.tests.test_stock.ShopWebTests.test_url_selects_product_not_extra_form_field) ... ok
+test_database_rejects_negative_stock (shop.tests.test_stock.StockTests.test_database_rejects_negative_stock) ... ok
+test_new_product_empty_by_default (shop.tests.test_stock.StockTests.test_new_product_empty_by_default) ... ok
+test_purchase_reduces_exactly_one (shop.tests.test_stock.StockTests.test_purchase_reduces_exactly_one) ... ok
+test_rollback_when_record_insert_fails (shop.tests.test_stock.StockTests.test_rollback_when_record_insert_fails) ... ok
+test_two_units_allow_only_two_purchases (shop.tests.test_stock.StockTests.test_two_units_allow_only_two_purchases) ... ok
+test_zero_refuses_with_no_new_purchase (shop.tests.test_stock.StockTests.test_zero_refuses_with_no_new_purchase) ... ok
+test_webpage_accessibility (shop.tests.test_views.PurchaseCreateTestCase.test_webpage_accessibility) ... ok
+test_two_buyers_one_last_unit (shop.tests.test_stock.ConcurrentSaleTests.test_two_buyers_one_last_unit) ... ok
+test_no_row_updated_means_no_purchase (shop.tests.test_unit.BusinessRuleTests.test_no_row_updated_means_no_purchase) ... ok
+test_updated_row_authorizes_one_purchase (shop.tests.test_unit.BusinessRuleTests.test_updated_row_authorizes_one_purchase) ... ok
+test_both_fields_required (shop.tests.test_unit.PurchaseFormTests.test_both_fields_required) ... ok
+test_limit_is_inclusive (shop.tests.test_unit.PurchaseFormTests.test_limit_is_inclusive) ... ok
+test_limits (shop.tests.test_unit.PurchaseFormTests.test_limits) ... ok
+test_spaces_are_not_a_name (shop.tests.test_unit.PurchaseFormTests.test_spaces_are_not_a_name) ... ok
+test_strips_whitespace (shop.tests.test_unit.PurchaseFormTests.test_strips_whitespace) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.270s
+
+OK
+Destroying test database for alias 'default' ('test_django_db_variant3')...
+ OK
+System check identified no issues (0 silenced).

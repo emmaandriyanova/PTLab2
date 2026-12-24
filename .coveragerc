@@ -1,0 +1,7 @@
+[run]
+branch = True
+source = shop
+omit =
+    */migrations/*
+    */tests/*
+    */__init__.py
