@@ -1,0 +1,15 @@
+test_no_row_updated_means_no_purchase (shop.tests.test_unit.BusinessRuleTests.test_no_row_updated_means_no_purchase) ... ok
+test_updated_row_authorizes_one_purchase (shop.tests.test_unit.BusinessRuleTests.test_updated_row_authorizes_one_purchase) ... ok
+test_both_fields_required (shop.tests.test_unit.PurchaseFormTests.test_both_fields_required) ... ok
+test_limit_is_inclusive (shop.tests.test_unit.PurchaseFormTests.test_limit_is_inclusive) ... ok
+test_limits (shop.tests.test_unit.PurchaseFormTests.test_limits) ... ok
+test_spaces_are_not_a_name (shop.tests.test_unit.PurchaseFormTests.test_spaces_are_not_a_name) ... ok
+test_strips_whitespace (shop.tests.test_unit.PurchaseFormTests.test_strips_whitespace) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.002s
+
+OK
+Found 7 test(s).
+Skipping setup of unused database(s): default.
+System check identified no issues (0 silenced).
